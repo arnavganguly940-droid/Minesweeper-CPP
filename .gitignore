@@ -1,0 +1,4 @@
+minesweeper
+*.exe
+*.Zone.Identifier
+.vscode/
